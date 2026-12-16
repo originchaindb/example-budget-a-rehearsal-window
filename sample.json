@@ -1,0 +1,17 @@
+[
+  {
+    "id": "Open",
+    "start_sec": 0,
+    "end_sec": 25
+  },
+  {
+    "id": "Fade",
+    "start_sec": 25,
+    "end_sec": 30
+  },
+  {
+    "id": "Finale",
+    "start_sec": 90,
+    "end_sec": 105
+  }
+]

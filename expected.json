@@ -1,0 +1,21 @@
+[
+  [
+    {
+      "id": "Fade",
+      "length": 5
+    },
+    {
+      "id": "Finale",
+      "length": 15
+    },
+    {
+      "id": "Open",
+      "length": 25
+    }
+  ],
+  [
+    {
+      "span": 105
+    }
+  ]
+]
