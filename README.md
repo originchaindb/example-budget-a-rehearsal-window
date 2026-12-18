@@ -1,6 +1,6 @@
 # Budget a rehearsal window
 
-**Stage lighting** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3005) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#budget-a-rehearsal-window)
+**Stage lighting** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3005)
 
 **Does the rehearsal include silent gaps?** A lighting crew needs the full rehearsal window, including waits between cues. Adding the active moments would cut the booking short.
 
